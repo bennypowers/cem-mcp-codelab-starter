@@ -1,0 +1,19 @@
+{
+  "name": "cem-mcp-codelab-starter",
+  "version": "1.0.0",
+  "main": "index.html",
+  "scripts": {
+    "start": "wds --watch --open"
+  },
+  "keywords": [],
+  "author": "Benny Powers",
+  "license": "ISC",
+  "description": "Scaffolding to play around with CEM MCP and RHDS",
+  "dependencies": {
+    "@rhds/elements": "^4.0.0"
+  },
+  "devDependencies": {
+    "@pwrs/cem": "^0.6.7",
+    "@web/dev-server": "^0.4.6"
+  }
+}
